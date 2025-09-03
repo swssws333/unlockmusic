@@ -7,7 +7,7 @@
   "description": "Unlock encrypted music file in browser.",
   "repository": {
     "type": "git",
-    "url": "https://git.unlock-music.dev/um/web"
+    "url": "https://git.um-react.app/um/web.git"
   },
   "private": true,
   "scripts": {
