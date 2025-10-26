@@ -83,7 +83,7 @@ export default {
       tableData: [],
       playing_url: '',
       playing_auto: false,
-      filename_policy: FilenamePolicy.ArtistAndTitle,
+      filename_policy: FilenamePolicy.TitleAndArtist,
       instant_save: false,
       FilenamePolicies,
       dir: null,

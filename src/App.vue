@@ -50,7 +50,8 @@ export default {
       if (!!mask) mask.remove();
       let updateInfo;
       try {
-        updateInfo = await checkUpdate(this.version);
+        // todo checkUpdate
+        // updateInfo = await checkUpdate(this.version);
       } catch (e) {
         console.warn('check version info failed', e);
       }

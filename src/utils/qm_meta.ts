@@ -65,9 +65,10 @@ export async function extractQQMusicMeta(
   info.artist = info.artist || '';
 
   let imageURL = GetCoverFromFile(musicMeta);
-  if (!imageURL) {
-    imageURL = await getCoverImage(info.title, info.artist, musicMeta.common.album);
-  }
+  // todo getCoverImage
+  // if (!imageURL) {
+  //   imageURL = await getCoverImage(info.title, info.artist, musicMeta.common.album);
+  // }
 
   return {
     title: info.title,
